@@ -1,0 +1,6 @@
+2027-01-01T08:59:00Z INFO synthetic startup
+2027-01-01T09:00:00Z [WARN] synthetic queue warning
+{"timestamp":"2027-01-01T16:15:00+07:00","level":"error","message":"synthetic failure"}
+2027-01-01T10:00:00Z [CRITICAL] synthetic alert
+DEBUG synthetic no timestamp
+unsupported line
